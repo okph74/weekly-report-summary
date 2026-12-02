@@ -1,0 +1,9 @@
+{"week":4,
+ "checks":[{"id":"c4","status":"확인 필요","evidence":"\"계약 협의 진행 중\"만 있고 회의 결과와 예산 결정이 원문에 없음"},
+  {"id":"c5","status":"보고 누락","evidence":"4주차 보고에 C사 언급 없음"},
+  {"id":"c6","status":"완료","evidence":"4주차 \"D사 계약 체결\" (연 5,000만원)"}],
+ "new_commitments":[{"commitment":"12월 매출 목표 수립","topic":"매출"},{"commitment":"물류 시스템 업체 계약 체결","topic":"물류 시스템"},
+  {"commitment":"대시보드 오픈 준비","topic":"대시보드","due":"12월 초"}],
+ "metrics":{"month":"2026-11","period":"11/23~11/27","status":"주의","sales":3.5,"target":3.0,"mtd_reported":12.8,"mtd_target":12,"new_contracts":1},
+ "projects":[{"name":"신규 물류 시스템 도입","actual":50,"plan":55},{"name":"거래처 관리 대시보드","actual":90,"plan":85}],
+ "indicators":[{"name":"원자재 단가","change_pct":2.4}]}

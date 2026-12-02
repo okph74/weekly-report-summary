@@ -1,0 +1,9 @@
+{"week":3,
+ "checks":[{"id":"c1","status":"완료","evidence":"3주차 보고에 \"업체 평가 완료\""},
+  {"id":"c2","status":"보고 누락","evidence":"3주차 보고에 A사 언급 없음"},
+  {"id":"c3","status":"확인 필요","evidence":"잔여 3.5억 수치는 있으나 점검 실시 여부는 원문에 없음"}],
+ "new_commitments":[{"commitment":"물류 시스템 예산 결정 회의","topic":"물류 시스템","due":"11/25"},
+  {"commitment":"C사와 납기 및 향후 일정 협의","topic":"거래처 C사"},{"commitment":"D사 계약 조건 협상 마무리","topic":"신규 거래처"}],
+ "metrics":{"month":"2026-11","period":"11/16~11/20","status":"위험","sales":2.4,"target":3.0,"mtd_reported":8.5,"mtd_target":12,"new_contracts":0},
+ "projects":[{"name":"신규 물류 시스템 도입","actual":45,"plan":50},{"name":"거래처 관리 대시보드","actual":80,"plan":75}],
+ "indicators":[{"name":"원자재 단가","change_pct":2.0}]}

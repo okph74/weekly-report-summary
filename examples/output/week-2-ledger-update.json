@@ -1,0 +1,6 @@
+{"week":2,"opening_mtd":2.9,
+ "new_commitments":[{"commitment":"물류 시스템 업체 평가 회의","topic":"물류 시스템","due":"11/17"},
+  {"commitment":"신규 거래처 A사 초도 납품 진행","topic":"신규 거래처"},{"commitment":"월 목표 중간 점검","topic":"매출"}],
+ "metrics":{"month":"2026-11","period":"11/9~11/13","status":"정상","sales":3.2,"target":3.0,"mtd_reported":6.1,"mtd_target":12,"new_contracts":2},
+ "projects":[{"name":"신규 물류 시스템 도입","actual":40,"plan":40},{"name":"거래처 관리 대시보드","actual":70,"plan":65}],
+ "indicators":[{"name":"원자재 단가","change_pct":1.5}]}
